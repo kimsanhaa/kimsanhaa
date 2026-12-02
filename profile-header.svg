@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+  <title id="title">Sanha | Backend Developer</title>
+  <desc id="desc">Java, Spring Boot, APIs and real-time services. A minimal teal profile banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101f29"/><stop offset="1" stop-color="#0d171e"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#5eead4" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="960" height="240" rx="16" fill="url(#bg)"/>
+  <rect width="960" height="240" rx="16" fill="url(#grid)"/>
+  <rect x="40" y="42" width="32" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="84" y="48" fill="#75dfd1" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2.5">BACKEND DEVELOPER</text>
+  <text x="40" y="123" fill="#f0f8fa" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Sanha<tspan fill="#5eead4">.</tspan></text>
+  <text x="43" y="161" fill="#adc3cf" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18">APIs. Real-time services. Performance.</text>
+  <text x="43" y="207" fill="#7d9aaa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1">JAVA / SPRING BOOT</text>
+  <g fill="none" stroke="#5eead4" stroke-width="1.2">
+    <rect x="724" y="55" width="150" height="130" rx="12" stroke-opacity=".22"/>
+    <path d="M724 89H874" stroke-opacity=".2"/>
+    <path d="M766 114L752 130L766 146M832 114L846 130L832 146M809 109L789 151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8"/>
+  </g>
+  <circle cx="740" cy="72" r="3" fill="#5eead4"/><circle cx="752" cy="72" r="3" fill="#5eead4" opacity=".45"/><circle cx="764" cy="72" r="3" fill="#5eead4" opacity=".2"/>
+</svg>
